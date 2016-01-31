@@ -6,3 +6,7 @@
 
 3rd version - oauth authentication added:
 ![screenshot of 3rd version of blog](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2015-12-05 14:22:25.png)
+
+4th version - added post creation/editing screens:
+![screenshot of post creation page](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2016-01-31 16:48:54.png)
+![screenshot of post editing page](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2016-01-31 16:49:37.png)
