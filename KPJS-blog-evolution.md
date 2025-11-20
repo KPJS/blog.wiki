@@ -1,15 +1,19 @@
 1st version - plain html files used as blog post storage:
-![screenshot of 1st version of blog](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2015-11-01 19:07:39.png)
+<img width="1366" height="744" alt="Screenshot from 2015-11-01 19_07_39" src="https://github.com/user-attachments/assets/6013566b-3671-4b0f-9a79-73460f64fb94" />
+
 
 2nd version - mongo used for post storage:
-![screenshot of 2nd version of blog](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2015-11-17 16:56:24.png)
+<img width="1366" height="744" alt="Screenshot from 2015-11-17 16_56_24" src="https://github.com/user-attachments/assets/1e9f5021-9edf-409f-b547-e1a398b72bd7" />
+
 
 3rd version - oauth authentication added:
-![screenshot of 3rd version of blog](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2015-12-05 14:22:25.png)
+<img width="1366" height="744" alt="Screenshot from 2015-12-05 14_22_25" src="https://github.com/user-attachments/assets/d321d40e-c0c2-4a4f-87d2-c1c24fcc731c" />
+
 
 4th version - added post creation/editing screens:
-![screenshot of post creation page](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2016-01-31 16:48:54.png)
-![screenshot of post editing page](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2016-01-31 16:49:37.png)
+<img width="1366" height="744" alt="Screenshot from 2016-01-31 16_48_54" src="https://github.com/user-attachments/assets/f5839c6a-1c95-42de-aa58-57c9358858e9" />
+<img width="1366" height="744" alt="Screenshot from 2016-01-31 16_49_37" src="https://github.com/user-attachments/assets/24c90c2f-f0a1-46c2-8286-fe2d77d324af" />
+
 
 5th version - new design by @demetraa
-![screenshot of new design](https://github.com/KPJS/blog/wiki/blog-evolution-screens/Screenshot from 2016-07-01 17:26:19.png)
+<img width="1366" height="744" alt="Screenshot from 2016-07-01 17_26_19" src="https://github.com/user-attachments/assets/0a34133c-0736-410b-a3b8-114a3ba1d7cf" />
